@@ -1,0 +1,185 @@
+/* 🌈 Dynamic Background Colors */
+.Weather {
+  transition: background 0.8s ease;
+}
+
+.Weather.default {
+  background: linear-gradient(135deg, #74b9ff, #a29bfe);
+}
+
+.Weather.clear {
+  background: linear-gradient(135deg, #f9d423, #ff4e50); /* sunny */
+}
+
+.Weather.clouds {
+  background: linear-gradient(135deg, #757f9a, #d7dde8); /* cloudy */
+}
+
+.Weather.rain {
+  background: linear-gradient(135deg, #4facfe, #00f2fe); /* rainy */
+}
+
+.Weather.thunderstorm {
+  background: linear-gradient(135deg, #232526, #414345); /* thunder */
+}
+
+.Weather.snow {
+  background: linear-gradient(135deg, #83a4d4, #b6fbff); /* snowy */
+}
+
+.Weather.mist,
+.Weather.haze,
+.Weather.fog {
+  background: linear-gradient(135deg, #bdc3c7, #2c3e50); /* foggy */
+}
+
+
+/* 🌤️ General Layout */
+.Weather {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #74b9ff, #a29bfe);
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+/* 🔍 Search Bar */
+.search-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 40px;
+  padding: 6px 10px;
+  margin-bottom: 30px;
+  backdrop-filter: blur(5px);
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s ease;
+  width: 100%;
+  max-width: 400px;
+}
+
+.search-bar:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.02);
+}
+
+.search-bar input {
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #fff;
+  font-size: 16px;
+  padding: 10px;
+  flex: 1;
+}
+
+.search-bar input::placeholder {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* 🔘 Search Icon Styling */
+.search-bar img {
+  width: 30px;
+  height: 30px;
+  margin-left: 8px;
+  padding: 6px;
+  background: #fff;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.search-bar img:hover {
+  transform: scale(1.1);
+  background: #f1f1f1;
+}
+
+.search-bar img:active {
+  transform: scale(0.95);
+}
+
+/* ☁️ Weather Info Box */
+.weather-info {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 30px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.weather-info img {
+  width: 100px;
+  height: 100px;
+  margin: 10px 0;
+}
+
+.weather-info h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.weather-info h1 {
+  font-size: 50px;
+  font-weight: 700;
+  margin: 10px 0;
+}
+
+.weather-info p {
+  font-size: 16px;
+  text-transform: capitalize;
+}
+
+/* 🌡️ Details Section */
+.details {
+  margin-top: 20px;
+  background: rgba(0, 0, 0, 0.25);
+  border-radius: 15px;
+  padding: 15px;
+}
+
+.details p {
+  margin: 5px 0;
+  font-size: 15px;
+}
+
+/* ⏳ Loading State */
+.Weather > p {
+  font-size: 18px;
+  color: #f1f1f1;
+  margin-top: 20px;
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 480px) {
+  .weather-info {
+    padding: 20px;
+    max-width: 300px;
+  }
+
+  .weather-info h1 {
+    font-size: 40px;
+  }
+
+  .search-bar {
+    max-width: 320px;
+  }
+
+  .search-bar input {
+    font-size: 14px;
+    width: 150px;
+  }
+
+  .search-bar img {
+    width: 26px;
+    height: 26px;
+  }
+}
